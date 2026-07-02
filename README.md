@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/1287608762.svg)](https://doi.org/10.5281/zenodo.21143107)
 # Supplementary data and code — VFB-MCP paper
 
 Supplementary materials for the paper on exposing **Virtual Fly Brain (VFB)** — an
