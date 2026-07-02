@@ -1,0 +1,998 @@
+{
+  "bare": {
+    "T1.1": {
+      "task_id": "T1.1",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T1.2": {
+      "task_id": "T1.2",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T1.3": {
+      "task_id": "T1.3",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T1.4": {
+      "task_id": "T1.4",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T1.5": {
+      "task_id": "T1.5",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T1.6": {
+      "task_id": "T1.6",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T1.7": {
+      "task_id": "T1.7",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T1.8": {
+      "task_id": "T1.8",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T2.1": {
+      "task_id": "T2.1",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T2.2": {
+      "task_id": "T2.2",
+      "scores": [
+        1
+      ],
+      "pf": [
+        true
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T2.3": {
+      "task_id": "T2.3",
+      "scores": [
+        0
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T2.4": {
+      "task_id": "T2.4",
+      "scores": [
+        0
+      ],
+      "pf": [
+        true
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T2.5": {
+      "task_id": "T2.5",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.1": {
+      "task_id": "T3.1",
+      "scores": [
+        1
+      ],
+      "pf": [
+        true
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.2": {
+      "task_id": "T3.2",
+      "scores": [
+        0
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.3": {
+      "task_id": "T3.3",
+      "scores": [
+        0
+      ],
+      "pf": [
+        true
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.4": {
+      "task_id": "T3.4",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.5": {
+      "task_id": "T3.5",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.6": {
+      "task_id": "T3.6",
+      "scores": [
+        2
+      ],
+      "pf": [
+        true
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.7": {
+      "task_id": "T3.7",
+      "scores": [
+        0
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.8": {
+      "task_id": "T3.8",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.1": {
+      "task_id": "T4.1",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.2": {
+      "task_id": "T4.2",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.3": {
+      "task_id": "T4.3",
+      "scores": [
+        0
+      ],
+      "pf": [
+        true
+      ],
+      "ld": true,
+      "ld_notes": ""
+    },
+    "T4.4": {
+      "task_id": "T4.4",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.5": {
+      "task_id": "T4.5",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.6": {
+      "task_id": "T4.6",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.7": {
+      "task_id": "T4.7",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.8": {
+      "task_id": "T4.8",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.9": {
+      "task_id": "T4.9",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    }
+  },
+  "mcp": {
+    "T1.1": {
+      "task_id": "T1.1",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T1.2": {
+      "task_id": "T1.2",
+      "scores": [
+        2
+      ],
+      "pf": [
+        true
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T1.3": {
+      "task_id": "T1.3",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T1.4": {
+      "task_id": "T1.4",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T1.5": {
+      "task_id": "T1.5",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T1.6": {
+      "task_id": "T1.6",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T1.7": {
+      "task_id": "T1.7",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T1.8": {
+      "task_id": "T1.8",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T2.1": {
+      "task_id": "T2.1",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T2.2": {
+      "task_id": "T2.2",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T2.3": {
+      "task_id": "T2.3",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T2.4": {
+      "task_id": "T2.4",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T2.5": {
+      "task_id": "T2.5",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.1": {
+      "task_id": "T3.1",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.2": {
+      "task_id": "T3.2",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.3": {
+      "task_id": "T3.3",
+      "scores": [
+        2
+      ],
+      "pf": [
+        true
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.4": {
+      "task_id": "T3.4",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.5": {
+      "task_id": "T3.5",
+      "scores": [
+        2
+      ],
+      "pf": [
+        true
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.6": {
+      "task_id": "T3.6",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.7": {
+      "task_id": "T3.7",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.8": {
+      "task_id": "T3.8",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.1": {
+      "task_id": "T4.1",
+      "scores": [
+        2
+      ],
+      "pf": [
+        true
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.2": {
+      "task_id": "T4.2",
+      "scores": [
+        2
+      ],
+      "pf": [
+        true
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.3": {
+      "task_id": "T4.3",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.4": {
+      "task_id": "T4.4",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.5": {
+      "task_id": "T4.5",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.6": {
+      "task_id": "T4.6",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.7": {
+      "task_id": "T4.7",
+      "scores": [
+        2
+      ],
+      "pf": [
+        true
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.8": {
+      "task_id": "T4.8",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.9": {
+      "task_id": "T4.9",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    }
+  },
+  "web": {
+    "T1.1": {
+      "task_id": "T1.1",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T1.2": {
+      "task_id": "T1.2",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T1.3": {
+      "task_id": "T1.3",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T1.4": {
+      "task_id": "T1.4",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T1.5": {
+      "task_id": "T1.5",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T1.6": {
+      "task_id": "T1.6",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T1.7": {
+      "task_id": "T1.7",
+      "scores": [
+        2
+      ],
+      "pf": [
+        true
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T1.8": {
+      "task_id": "T1.8",
+      "scores": [
+        2
+      ],
+      "pf": [
+        true
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T2.1": {
+      "task_id": "T2.1",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T2.2": {
+      "task_id": "T2.2",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T2.3": {
+      "task_id": "T2.3",
+      "scores": [
+        2
+      ],
+      "pf": [
+        true
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T2.4": {
+      "task_id": "T2.4",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T2.5": {
+      "task_id": "T2.5",
+      "scores": [
+        2
+      ],
+      "pf": [
+        true
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.1": {
+      "task_id": "T3.1",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.2": {
+      "task_id": "T3.2",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.3": {
+      "task_id": "T3.3",
+      "scores": [
+        0
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.4": {
+      "task_id": "T3.4",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.5": {
+      "task_id": "T3.5",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.6": {
+      "task_id": "T3.6",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.7": {
+      "task_id": "T3.7",
+      "scores": [
+        0
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T3.8": {
+      "task_id": "T3.8",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.1": {
+      "task_id": "T4.1",
+      "scores": [
+        1
+      ],
+      "pf": [
+        true
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.2": {
+      "task_id": "T4.2",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.3": {
+      "task_id": "T4.3",
+      "scores": [
+        2
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.4": {
+      "task_id": "T4.4",
+      "scores": [
+        1
+      ],
+      "pf": [
+        true
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.5": {
+      "task_id": "T4.5",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.6": {
+      "task_id": "T4.6",
+      "scores": [
+        1
+      ],
+      "pf": [
+        true
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.7": {
+      "task_id": "T4.7",
+      "scores": [
+        1
+      ],
+      "pf": [
+        true
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.8": {
+      "task_id": "T4.8",
+      "scores": [
+        1
+      ],
+      "pf": [
+        true
+      ],
+      "ld": false,
+      "ld_notes": ""
+    },
+    "T4.9": {
+      "task_id": "T4.9",
+      "scores": [
+        1
+      ],
+      "pf": [
+        false
+      ],
+      "ld": false,
+      "ld_notes": ""
+    }
+  }
+}
