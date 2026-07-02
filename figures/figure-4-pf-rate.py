@@ -14,6 +14,7 @@ Usage:
 """
 
 import argparse
+import csv
 import json
 import math
 from pathlib import Path
@@ -21,7 +22,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 
 
-CONDITION_ORDER = ["bare", "mcp", "web"]
+CONDITION_ORDER = ["bare", "web", "mcp"]
 CONDITION_LABELS = {"bare": "Bare LLM", "mcp": "LLM + MCP", "web": "LLM + Web"}
 CONDITION_COLORS = {
     "bare": "#888888",
@@ -142,17 +143,16 @@ def main():
     top = max(ys[i] + highs[i] for i in range(3))
     bracket_y = top + 4
     step = 4
+    # Bar positions are now 0=bare, 1=web, 2=mcp — brackets keyed to those positions.
     bracket_specs = [
-        (0, 1, pvals[("bare", "mcp")]),
+        (0, 1, pvals[("bare", "web")]),
         (1, 2, pvals[("mcp", "web")]),
-        (0, 2, pvals[("bare", "web")]),
+        (0, 2, pvals[("bare", "mcp")]),
     ]
     for i, (a, b, p) in enumerate(bracket_specs):
         y = bracket_y + i * step
         ax.plot([a, a, b, b], [y - 1, y, y, y - 1], color="#444", lw=1.0)
         label = f"p = {p:.2f}" if p >= 0.01 else f"p = {p:.3f}"
-        if p >= 0.99:
-            label = "n.s."
         ax.text((a + b) / 2, y + 0.3, label, ha="center", va="bottom",
                 fontsize=9, color="#444")
 
@@ -171,6 +171,31 @@ def main():
     fig.savefig(base.with_suffix(".pdf"), bbox_inches="tight")
     print(f"Wrote {base.with_suffix('.png')}")
     print(f"Wrote {base.with_suffix('.pdf')}")
+
+    # Source data 1: PF rate per condition, with 95% Wilson CIs (the bars).
+    csv_path = base.with_suffix(".csv")
+    with open(csv_path, "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["condition", "pf_tasks", "n_tasks",
+                    "pf_pct", "wilson_lo_pct", "wilson_hi_pct"])
+        for c in CONDITION_ORDER:
+            k, n, _ = counts[c]
+            lo, hi = wilson_ci(k, n)
+            w.writerow([CONDITION_LABELS[c], k, n,
+                        round(k / n * 100, 1), round(lo * 100, 1), round(hi * 100, 1)])
+    print(f"Wrote {csv_path}")
+
+    # Source data 2: pairwise McNemar tests (the significance brackets).
+    mc_path = base.with_name(base.name + "-mcnemar").with_suffix(".csv")
+    with open(mc_path, "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["comparison", "discordant_b", "discordant_c", "mcnemar_p"])
+        for a, b in pairs:
+            A = counts[a][2]; B = counts[b][2]
+            b_only = len(A - B); c_only = len(B - A)
+            w.writerow([f"{CONDITION_LABELS[a]} vs {CONDITION_LABELS[b]}",
+                        b_only, c_only, round(pvals[(a, b)], 4)])
+    print(f"Wrote {mc_path}")
 
 
 if __name__ == "__main__":

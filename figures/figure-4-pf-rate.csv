@@ -1,0 +1,4 @@
+condition,pf_tasks,n_tasks,pf_pct,wilson_lo_pct,wilson_hi_pct
+Bare LLM,6,30,20.0,9.5,37.3
+LLM + Web,9,30,30.0,16.7,47.9
+LLM + MCP,6,30,20.0,9.5,37.3

@@ -11,6 +11,7 @@ Usage:
 """
 
 import argparse
+import csv
 import json
 import math
 from collections import defaultdict
@@ -19,7 +20,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 
 
-CONDITION_ORDER = ["bare", "mcp", "web"]
+CONDITION_ORDER = ["bare", "web", "mcp"]
 # Category IDs are numbered by empirical difficulty for non-MCP systems:
 # 1=simple knowledge, 2=integrative/survey, 3=multi-hop,
 # 4=graph traversal / quantitative.
@@ -186,6 +187,23 @@ def main():
     fig.savefig(base.with_suffix(".pdf"), bbox_inches="tight")
     print(f"Wrote {base.with_suffix('.png')}")
     print(f"Wrote {base.with_suffix('.pdf')}")
+
+    # Source data: precise-correct (score = 2) rate per category × condition,
+    # with 95% Wilson CIs — the points and error bars plotted above.
+    csv_path = base.with_suffix(".csv")
+    with open(csv_path, "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["category", "condition", "precise_k", "n",
+                    "precise_pct", "wilson_lo_pct", "wilson_hi_pct"])
+        for cat in categories:
+            for cond in CONDITION_ORDER:
+                k, n = per_category[cat][cond]
+                if n == 0:
+                    continue
+                lo, hi = wilson_ci(k, n)
+                w.writerow([cat, CONDITION_LABELS[cond], k, n,
+                            round(k / n * 100, 1), round(lo * 100, 1), round(hi * 100, 1)])
+    print(f"Wrote {csv_path}")
 
 
 if __name__ == "__main__":

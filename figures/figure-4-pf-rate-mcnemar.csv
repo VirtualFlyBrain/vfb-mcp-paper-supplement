@@ -1,0 +1,4 @@
+comparison,discordant_b,discordant_c,mcnemar_p
+Bare LLM vs LLM + MCP,5,5,1.0
+Bare LLM vs LLM + Web,6,9,0.6072
+LLM + MCP vs LLM + Web,4,7,0.5488

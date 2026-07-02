@@ -19,9 +19,9 @@ the three data figures (Figures 2–4) from the raw expert scores.
 | `scoring/parsed_scores.json` | Scores parsed out of the scoring sheets (output of `analyse_results.py`; input to the figures). |
 | `scoring/statistics.json` | Computed summary statistics and statistical tests (output of `analyse_results.py`). |
 | `analyse_results.py` | Parses the scoring sheets → `parsed_scores.json` + `statistics.json`. |
-| `figures/figure-2-score-heatmap.py` → `figures/figure-2-score-heatmap.{png,pdf}` | Renders the per-task × condition score heatmap (Figure 2) from `parsed_scores.json`. |
-| `figures/figure-3-precise-correct.py` → `figures/figure-3-precise-correct.{png,pdf}` | Renders the precise-correct rate per condition, by category, with Wilson 95% CIs (Figure 3). |
-| `figures/figure-4-pf-rate.py` → `figures/figure-4-pf-rate.{png,pdf}` | Renders the partial-fabrication (PF) rate per condition across all 30 tasks, with pairwise McNemar tests (Figure 4). |
+| `figures/figure-2-score-heatmap.py` → `figures/figure-2-score-heatmap.{png,pdf,csv}` | Renders the per-task × condition score heatmap (Figure 2) from `parsed_scores.json`. The `.csv` is the figure source data (median score per task × condition). |
+| `figures/figure-3-precise-correct.py` → `figures/figure-3-precise-correct.{png,pdf,csv}` | Renders the precise-correct rate per condition, by category, with Wilson 95% CIs (Figure 3). The `.csv` is the figure source data (per-category precise counts, %, and CIs). |
+| `figures/figure-4-pf-rate.py` → `figures/figure-4-pf-rate.{png,pdf,csv}` (+ `figure-4-pf-rate-mcnemar.csv`) | Renders the partial-fabrication (PF) rate per condition across all 30 tasks, with pairwise McNemar tests (Figure 4). Source data: PF rates + CIs (`.csv`) and the pairwise McNemar p-values (`-mcnemar.csv`). |
 
 ## Figures
 
@@ -95,7 +95,7 @@ python3 figures/figure-4-pf-rate.py         scoring/parsed_scores.json --out fig
 ```
 
 Step 1 regenerates `scoring/parsed_scores.json` and `scoring/statistics.json`; step 2
-regenerates the figure PNGs and PDFs in `figures/`. The versions committed here are the
+regenerates the figure PNGs, PDFs, and source-data CSVs in `figures/`. The versions committed here are the
 exact artifacts used in the paper, so re-running should reproduce them. (Figure numbers
 match the main article; Figure 1 is the architecture diagram and is not generated here.)
 

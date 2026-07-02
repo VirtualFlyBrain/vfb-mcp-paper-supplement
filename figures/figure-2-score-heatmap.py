@@ -13,6 +13,7 @@ Usage:
 """
 
 import argparse
+import csv
 import json
 from pathlib import Path
 
@@ -152,6 +153,17 @@ def main():
     fig.savefig(base.with_suffix(".pdf"), bbox_inches="tight")
     print(f"Wrote {base.with_suffix('.png')}")
     print(f"Wrote {base.with_suffix('.pdf')}")
+
+    # Source data: the median score per task × condition plotted in each cell.
+    csv_path = base.with_suffix(".csv")
+    with open(csv_path, "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["task_id", "category"] + [CONDITION_LABELS[c] for c in CONDITION_ORDER])
+        for i, tid in enumerate(task_ids):
+            row = [tid, task_sort_key(tid)[0]]
+            row += ["" if np.isnan(mat[i, j]) else int(mat[i, j]) for j in range(n_conds)]
+            w.writerow(row)
+    print(f"Wrote {csv_path}")
 
 
 if __name__ == "__main__":
