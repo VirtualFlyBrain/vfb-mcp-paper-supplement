@@ -5,8 +5,7 @@ per-category split).
 
 A task counts as PF if any rep was marked PF=yes (matches the headline
 analysis and the per-category figure). Pairwise McNemar tests reported above
-the bars — PF is a paired binary outcome across conditions on the same
-tasks, so McNemar (not chi-squared) is the right test.
+the bars.
 
 Usage:
     python3 figures/figure-4-pf-rate.py \
